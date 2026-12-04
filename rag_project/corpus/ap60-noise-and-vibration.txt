@@ -1,0 +1,9 @@
+AP-60 NOISE AND VIBRATION DATA
+
+Sound pressure level at 1 metre, at nominal speed: 72 dB(A).
+At 50 % speed with the DL-10 controller: 61 dB(A).
+
+Vibration at commissioning (typical new pump on a correct foundation): below 2.0 mm/s.
+Alarm limit recommended by Aldervale: 4.5 mm/s (see the maintenance schedule).
+
+Hearing protection is recommended for work longer than 1 hour close to a running AP-60 at nominal speed.

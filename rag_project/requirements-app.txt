@@ -1,0 +1,5 @@
+# Extra packages for the chat interface (app.py). Install after requirements.txt:
+#   pip install -r requirements.txt -r requirements-app.txt
+gradio==6.33.0
+# fastapi 0.165 (pulled in by gradio) breaks with opentelemetry-api 1.46 (module renamed): pin the last working one.
+opentelemetry-api==1.45.3
